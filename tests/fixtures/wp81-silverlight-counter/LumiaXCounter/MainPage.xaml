@@ -1,0 +1,11 @@
+<phone:PhoneApplicationPage
+    x:Class="LumiaXCounter.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:phone="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone">
+    <StackPanel Margin="24,32,24,0" VerticalAlignment="Top">
+        <TextBlock Text="LumiaX Counter" FontSize="30" TextWrapping="Wrap" />
+        <TextBlock x:Name="CountText" Text="0" FontSize="72" Margin="0,12,0,12" />
+        <Button Content="Add" Click="AddButton_Click" />
+    </StackPanel>
+</phone:PhoneApplicationPage>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Four Live Tiles inside the adaptive-icon safe zone. -->
+    <path
+        android:fillColor="#FF0078D7"
+        android:pathData="M34,34h18v18h-18z" />
+    <path
+        android:fillColor="#FF2B88D8"
+        android:pathData="M56,34h18v18h-18z" />
+    <path
+        android:fillColor="#FF2B88D8"
+        android:pathData="M34,56h18v18h-18z" />
+    <path
+        android:fillColor="#FF0078D7"
+        android:pathData="M56,56h18v18h-18z" />
+</vector>

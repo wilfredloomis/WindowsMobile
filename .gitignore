@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+local.properties
+.kotlin/
+
+# Local tool metadata
+.ccode/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Native host builds
+native/cpp-engine/build/
+cmake-build-*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Proprietary application packages dropped in for local testing are never committed
+tests/samples/real/*
+!tests/samples/real/README.md

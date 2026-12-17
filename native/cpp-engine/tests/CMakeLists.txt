@@ -1,0 +1,11 @@
+add_executable(pe_scanner_test pe_scanner_test.cpp)
+target_link_libraries(pe_scanner_test PRIVATE lumiax_engine)
+target_compile_features(pe_scanner_test PRIVATE cxx_std_17)
+target_compile_options(pe_scanner_test PRIVATE -Wall -Wextra -Werror)
+add_test(NAME pe_scanner COMMAND pe_scanner_test)
+
+add_executable(assembly_metadata_test assembly_metadata_test.cpp)
+target_link_libraries(assembly_metadata_test PRIVATE lumiax_engine)
+target_compile_features(assembly_metadata_test PRIVATE cxx_std_17)
+target_compile_options(assembly_metadata_test PRIVATE -Wall -Wextra -Werror)
+add_test(NAME assembly_metadata COMMAND assembly_metadata_test)
